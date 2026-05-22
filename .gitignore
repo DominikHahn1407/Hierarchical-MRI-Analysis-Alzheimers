@@ -1,0 +1,261 @@
+# OS files
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.Spotlight-V100
+.Trashes
+._*
+
+# Editor / IDE files
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+debug.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.template
+*.local
+
+# Dependency directories
+node_modules/
+bower_components/
+vendor/
+packages/
+
+# Build outputs
+dist/
+build/
+out/
+target/
+release/
+debug/
+bin/
+obj/
+coverage/
+htmlcov/
+site/
+public/build/
+
+# Cache directories
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+vite.config.*.timestamp-*
+vite.config.*.mjs
+.eslintcache
+.stylelintcache
+
+# Test / coverage
+coverage/
+.nyc_output/
+.pytest_cache/
+.tox/
+.nox/
+.junit/
+test-results/
+playwright-report/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pythonenv/
+venv/
+.venv/
+env/
+ENV/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+*.egg
+.pyre/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# JavaScript / TypeScript
+npm-debug.log*
+yarn.lock
+# Remove yarn.lock above if you want reproducible Yarn installs
+pnpm-lock.yaml
+# Remove pnpm-lock.yaml above if you want reproducible pnpm installs
+package-lock.json
+# Remove package-lock.json above if you want reproducible npm installs
+
+# Java / Kotlin / Gradle
+.gradle/
+build/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# C / C++ / CMake
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.app
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+
+# Go
+*.test
+*.prof
+vendor/
+
+# Rust
+target/
+Cargo.lock
+# Remove Cargo.lock above for applications; keep ignored for libraries only
+
+# PHP / Composer
+vendor/
+composer.phar
+
+# Ruby
+.bundle/
+vendor/bundle/
+*.gem
+.ruby-version
+.ruby-gemset
+
+# Swift / Xcode
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+
+# Android
+.gradle/
+local.properties
+*.apk
+*.aab
+*.ap_
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Media / generated assets
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.mp3
+*.wav
+
+# Secrets / certificates
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+secrets/
+credentials/
+service-account*.json
+
+# Temporary folders
+tmp/
+temp/
+.cache/
